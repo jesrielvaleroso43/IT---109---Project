@@ -1,0 +1,26 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+
+class DatabaseSeeder extends Seeder
+{
+    /**
+     * Seed the application's database.
+     *
+     * @return void
+     */
+    public function run()
+    {
+        $this->call([
+            UserSeeder::class,
+            FacilitySeeder::class,
+            RoomTypeSeeder::class,
+            RoomSeeder::class,
+            EventSeeder::class,
+            FoodSeeder::class,
+            SliderSeeder::class,
+        ]);
+    }
+} 
